@@ -147,6 +147,19 @@ h2 {
   font-size: clamp(1.05rem, 2vw, 1.25rem);
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.hero-actions .primary-link,
+.hero-actions .text-link {
+  margin-top: 0;
+}
+
 .primary-link {
   display: inline-flex;
   gap: 1rem;
